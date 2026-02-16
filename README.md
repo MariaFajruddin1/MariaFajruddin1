@@ -81,6 +81,7 @@ Improved performance, fixed UI/UX issues, and optimized backend logic in existin
 ## 📫 Connect With Me
 
 💼 LinkedIn — https://www.linkedin.com/in/maria-fajruddin-272567253/
+
 📧 Email — mariafajruddin@email.com  
 
 ---
