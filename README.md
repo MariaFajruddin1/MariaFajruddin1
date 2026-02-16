@@ -10,69 +10,79 @@
 
 ## 💎 Professional Summary
 
-Passionate Full Stack Developer focused on building modern, scalable, and high-performance web applications.
+Full Stack Developer focused on building modern, scalable, and high-performance web applications. 
 
-I combine **clean UI design**, **robust backend systems**, and **smart database architecture** to deliver complete digital solutions.
+Experienced in developing complete systems — from intuitive frontend interfaces to robust backend APIs and optimized database architecture. 
+
+Committed to writing clean, maintainable, and production-ready code.
 
 ---
 
-## 🛠 Tech Arsenal
+## 🛠 Technical Expertise
 
 ### ⚡ Frontend
-React • Next.js • TypeScript • Tailwind CSS • JavaScript (ES6+)
+Next.js • React • TypeScript • Tailwind CSS • JavaScript (ES6+) • HTML5 • CSS3 • Responsive UI Development
 
 ### 🔥 Backend
-Node.js • Express.js • Prisma • REST APIs • Authentication Systems
+Node.js • Express.js • Prisma ORM • REST API Development • Authentication Systems
 
 ### 🗄 Database
-PostgreSQL • MongoDB • MySQL
+PostgreSQL • MongoDB • MySQL • Mongoose • Database Schema Design
 
 ### 🚀 DevOps & Tools
-Git • GitHub • Vercel • Render • Postman • Figma
-
----
-
-## 📊 GitHub Performance
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+Git • GitHub • Vercel • Postman • Figma
 
 ---
 
 ## 🔥 Featured Projects
 
-### 🛒 Enterprise E-Commerce Platform
-Full-stack application with authentication, admin dashboard, secure API integration, and optimized database design.
+### 🌐 Corporate Business Website
+Developed a modern, responsive company website with optimized performance and a structured layout for professional presentation.
 
-### 📊 Analytics Admin Dashboard
-Dynamic data visualization dashboard with CRUD operations and role-based access control.
+### 🛒 Full-Stack E-Commerce Platform
+Built a complete e-commerce system, including:
+- User authentication
+- Product management
+- Shopping cart functionality
+- Checkout process
+- Admin dashboard
+- Database integration
 
-### 🎥 Video Management System
-Upload, manage, and optimize video content with structured backend handling.
+### 📊 Admin Panel System
+Created a secure admin dashboard with:
+- CRUD operations
+- Data management
+- Role-based structure
+- Backend API integration
+
+### 🛠 Bug Fixing & Optimization Projects
+Improved performance, fixed UI/UX issues, and optimized backend logic in existing applications.
 
 ---
 
-## 🎯 Core Strengths
+## 🎯 Core Competencies
 
-✔ Clean Architecture  
-✔ Scalable System Design  
-✔ Pixel-Perfect UI Implementation  
-✔ Secure API Development  
-✔ Performance Optimization  
+✔ Clean & Maintainable Code  
+✔ Scalable Application Architecture  
+✔ RESTful API Design  
+✔ Responsive & Modern UI Development  
+✔ Database Structure & Optimization  
+✔ Debugging & Performance Improvement  
+✔ Secure Authentication Implementation  
+
+---
+
+## 🌍 Portfolio
+
+🚧 Portfolio Website — *Currently in Development (Launching Soon)*
 
 ---
 
 ## 🌍 Connect With Me
 
-💼 LinkedIn — Your Link  
-🌐 Portfolio — Your Website  
-📧 Email — your@email.com  
+💼 LinkedIn — https://www.linkedin.com/in/maria-fajruddin-272567253/
+🌐 Portfolio — Launching Soon  
+📧 Email — mariafajruddin@email.com  
 
 ---
 
