@@ -3,7 +3,7 @@
 <h3 align="center">Full Stack Developer • Software Engineer • Digital Builder</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=3000&color=00BFFF&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;Next.js+%7C+React+%7C+Node.js+Expert;Clean+Code+%2B+Powerful+Architecture;Turning+Ideas+Into+Tech+Businesses" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=3000&color=2BB0A6&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;Next.js+%7C+React+%7C+Node.js+Expert;Clean+Code+%2B+Powerful+Architecture;Turning+Ideas+Into+Tech+Businesses" />
 </p>
 
 ---
